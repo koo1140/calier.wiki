@@ -1,4 +1,4 @@
-Welcome to the Calier wiki!
+# Welcome to the Calier wiki!
 ![](https://raw.githubusercontent.com/koo1140/calier/refs/heads/main/octopus.png)
 <table>
   <tr>
